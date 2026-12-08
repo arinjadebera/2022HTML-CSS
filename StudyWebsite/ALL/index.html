@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+    <!--Menu-->
+    <head>
+        
+        <meta charset="UTF-8">
+        <title>Quick & Easy Tutorials </title>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel= "stylesheet" href="Menu.css">
+        <script src="https://kit.fontawesome.com/a076d05399.js"></script>
+
+        <div class="main_box">
+            <div class="sidebar_menu">
+                <div class="logo">
+                    <div id="mySidenav" class="sidenav"><br>
+                        <a href="javascript:void(0)" class="closebtn" onclick="closeNav()" style="font-size:30px;cursor:pointer;color: white;">&times;</a>
+                        <a href="index.html">Home</a> <br><br><br>
+                        <a href="About.html" target="_new">About</a><br><br><br>
+                        <a href="favicon.png">Docs</a><br><br><br>
+                        <a href="Codes.html">Codes</a><br><br><br>
+
+                    </div>
+                    <span style="font-size:30px;cursor:pointer;color: black;position: absolute;" onclick="openNav()">&#9776;</span>
+                    <a href="index.html">Quick & Easy Tutorials</a>
+                </div>
+            </div>
+        </div>
+    </head>
+    <body>
+        <!-- Display -->
+        <img src="Image/Screenshot from 2021-10-24 07-01-52.png">
+        <div class="parallax-text"><br><br>
+            <div class="typewriter">These tutorials contsist of programming lanuguages such as Python, HTML, CSS..</div>
+        </div>
+        <!-- Heading -->
+        <div class="heading">
+            <div class="typewriter">About</div>
+        </div>
+        <p>We provide free Tutorials on programming lanuguages such as HTML, CSS, JavaScript.., These tutorials are given by Kamalisri Bera which are very easy to understand and learn. I provide courses and books on these tutorials. <br> Follow us on </p>
+
+        <div class="heading">
+            <div class="typewriter">Docs</div>
+        </div>
+        
+          <div class="card" style="margin-top: 0px;">
+            <img src="Image/pythonbook.png"><br><br>
+              <h2><a href="#" target="new">Python</a></h2><br>
+              <p>Python is one of the easiest programming lanuguages. It is also used in the trending technologies AI.. It is also used in Machine Learning </p><br>
+              <a href="1. Basic Python (1).pdf" target="new">PDF Book</a>
+          </div>
+          <div class="card" style="margin-top: 0px;">
+            <img src="Image/pythonbook.png"><br><br>
+              <h2><a href="#" target="new">HTML</a></h2><br>
+              <p>HTML is one of the easiest programming lanuguages. It is also used in the trending technologies AI.. It is also used in Machine Learning </p><br>
+              <a href="#" target="new">PDF Book</a>
+          </div>
+          <div class="card" style="margin-top: 0px;">
+            <img src="Image/pythonbook.png"><br><br>
+              <h2><a href="#" target="new">CSS</a></h2><br>
+              <p>Python is one of the easiest programming lanuguages. It is also used in the trending technologies AI.. It is also used in Machine Learning </p><br>
+              <a href="1. Basic Python (1).pdf" target="new">PDF Book</a>
+          </div>
+
+
+
+          <div class="heading">
+            <div class="typewriter">Codes</div>
+        </div>
+
+
+        <p>I also share source codes of my programs</p>
+        <img src="AnaglogClockPic.png">
+        <div class="tab">
+            <button class="tablinks" onclick="openCode(event, 'HTML')" id="defaultOpen">HTML</button>
+            <button class="tablinks" onclick="openCode(event, 'CSS')">CSS</button>
+            <button class="tablinks" onclick="openCode(event, 'JS')">JavaScript</button>
+            <button class="tablinks" onclick="openCode(event, 'Result')">Result</button>
+
+          </div>
+          <div id="HTML" class="tabcontent">
+            <h3>HTML</h3>
+            <pre> 
+              
+            </pre>
+          </div>
+          <div id="CSS" class="tabcontent">
+            <h3>CSS</h3>
+            <pre>
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin-top: 1px;
+}
+.container{
+    position: relative;
+}
+.container::before{
+    content: '';
+    position: absolute;
+    bottom: -150px;
+    width: 100%;
+    height: 60px;
+    background: radial-gradient(rgba(0,0,0,0.2), transparent, transparent);
+    border-radius: 50%;
+}
+.box{
+    position: relative;
+    z-index: 1;
+    width: 400px;
+    height: 400px;
+    backdrop-filter: blur(25px);
+    border-radius: 50%;
+    border: 1px solid rgba(225, 225, 225, 0.5);
+    animation: animate 5s ease-in-out infinite;
+    animation-delay: -2.5s;
+}
+.clock{
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    right: 10px;
+    bottom: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: radial-gradient(transparent, rgba(255,255,255,0.2)), url(clock.png);
+    background-size: cover;
+    border-radius: 50%;
+    backdrop-filter: blur(25px);
+    border: 1px solid rgba( 255,255,255,0.5);
+    border-bottom: none;
+    border-right: none;
+    box-shadow: -10px -10px 20px rgba(255,255,255,0.1),
+    10px 10px 20px rgba(0,0,0,0.1),
+    0px 40px 50px  rgba(0,0,0,0.2);
+}
+.clock::before{
+    content: '';
+    position: absolute;
+    width: 15px;
+    height: 15px;
+    background:white;
+    border-radius: 50%;
+    z-index: 10000;
+}
+.hour,
+.min,
+.sec{
+    position: absolute;
+}
+.hour, .hr{
+    width: 160px;
+    height: 160px;
+}
+.min, .mn{
+    width: 190px;
+    height: 190px;
+}
+.sec, .sc{
+    width: 230px;
+    height: 230px;
+}
+.hr, .mn, .sc{
+    display: flex;
+    justify-content: center;
+    position: absolute;
+    border-radius: 50%;
+}
+.hr::before{
+    content: '';
+    position: absolute;
+    width: 8px;
+    height: 80px;
+    background: white;
+    z-index: 11;
+    border-radius: 6px;
+}
+.mn::before{
+    content: '';
+    position: absolute;
+    width: 4px;
+    height: 90px;
+    background: white;
+    z-index: 12;
+    border-radius: 6px;
+}
+.sc::before{
+    content: '';
+    position: absolute;
+    width: 2px;
+    height: 150px;
+    background: white;
+    z-index: 12;
+    border-radius: 6px;
+}
+
+body{
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+    background-image: linear-gradient(to bottom left,#0099cc,#33ccff,#cc33ff,#ff6666);
+    background-size: 350%;
+}
+.text{
+    color: wheat;
+    text-align: center;
+    text-transform: uppercase;
+    margin: 359px 0;
+    font-size: 22px;
+}               
+        </pre>
+        </div>
+        <div id="JS" class="tabcontent">
+        <h3>JavaScript</h3>
+        <pre>
+            const deg = 6;
+            const hr = document.querySelector('#hr')
+            const mn = document.querySelector('#mn')
+            const sc = document.querySelector('#sc')
+        
+            setInterval(() => {
+                let day = new Date();
+                let hh = day.getHours() * 30;
+                let mm = day.getMinutes() * deg;
+                let ss = day.getSeconds() * deg;
+        
+                hr.style.transform = `rotateZ(${hh+(mm/12)}deg)`
+                mn.style.transform = `rotateZ(${(mm)}deg)`
+                sc.style.transform = `rotateZ(${(ss)}deg)`
+            })
+        </pre>
+        </div>
+        <div id="Result" class="tabcontent">
+        <h3>Result</h3>
+        <a href="analogClock.html">Please open this link</a>
+        </div>
+        
+<footer>
+    <div class="main-content">
+        <div class="left box">
+            <h2>About Us</h2>
+            <div class="content">
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Accusamus, quisquam eius! Quis, enim voluptatibus reiciendis, odio libero nisi corporis eius eos maxime perspiciatis fuga repudiandae dolor inventore sed laboriosam error. </p>
+                <div class="social">
+                    <a href="https://facebook.com/"><span class="fab fa-facebook-f"></span></a>
+                    <a href="https://twitter.com/"><span class="fab fa-twitter"></span></a>
+                    <a href="https://instagram.com/"><span class="fab fa-instagram"></span></a>
+                    <a href="https://youtube.com/"><span class="fab fa-youtube"></span></a>
+                    <a href="https://github.com/"><span class="fab fa-github"></span></a>
+                    <a href="https://linkedin.com/"><span class="fab fa-linkedin"></span></a>
+
+                </div>
+            </div>
+        </div>
+        <div class="center box">
+            <h2>Address</h2>
+            <div class="content">
+                <div class="place">
+                    <span class="fas fa-map-marker-alt"></span>
+                    <span class="text">Place</span>
+                </div>
+            </div>
+                <div class="phone">
+                    <span class="fas fa-phone-alt"></span>
+                    <span class="text">Phone Number</span>
+                </div>
+                <div class="email">
+                    <span class="fas fa-envelope"></span>
+                    <span class="text">email</span>
+                </div>
+            </div>
+            
+            <div class="right box">
+                <h2>Contact</h2>
+                    <div class="content">
+                        <form action="#">
+                            <div class="email">
+                                <div class="text">Email *</div>
+                                <input type="email"required>
+                            </div>
+                            <div class="msg">
+                                <div class="text">Message *</div>
+                                <textarea cols="25" rows="2" required></textarea>
+                            </div>
+                            <div class="btn">
+                                <button type="submit">Send</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+        </div>
+        </div>
+    </div>
+</footer>
+</body>
+
+<script>
+    function openNav() {
+        document.getElementById("mySidenav").style.width = "250px";
+    }
+    
+    function closeNav() {
+        document.getElementById("mySidenav").style.width = "0";
+    }
+    
+    // Get the element with id="defaultOpen" and click on it
+    document.getElementById("defaultOpen").click();
+    function openCode(evt, code) {
+        var i, tabcontent, tablinks;
+        tabcontent = document.getElementsByClassName("tabcontent");
+        for (i = 0; i < tabcontent.length; i++) {
+        tabcontent[i].style.display = "none";
+        }
+        tablinks = document.getElementsByClassName("tablinks");
+        for (i = 0; i < tablinks.length; i++) {
+        tablinks[i].className = tablinks[i].className.replace(" active", "");
+        }
+        document.getElementById(code).style.display = "block";
+        evt.currentTarget.className += " active";
+    }
+    </script>
+</html>

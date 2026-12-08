@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+ 
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="images/favicon.png" type="image/x-icon">
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css"
+        rel="stylesheet" intergrity="sha384-wvfXpqpZZVQGK6TAh5PVIGOfQNHSoD2xbE+QkPxCAFINEevoEH3S10sibVcOQVnN"
+        crossorigin="anonymous">
+    <title>Booky</title>
+    <link rel="stylesheet" href="style.css">
+ 
+ 
+    <div class="mainmenu">
+        <nav>
+            <div class="logo">
+                <label>
+                    <input type="checkbox" name="">
+                    <div class="icon"><img src="images/Logo.gif" alt="logo"></div>
+                </label>
+            </div>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="books.html">Books</a></li>
+                <li><a href="games.html">Games</a></li>
+                <li><a href="purchase.html">Purchase</a></li>
+                <li><a href="login.html">Login</a></li>
+                <li><ion-icon name="settings-outline"></ion-icon></li>
+            </ul>
+        </nav>
+    </div>
+</head>
+ 
+<body>
+ <!-- Book View -->
+ <div class="content">
+    <div class="booksliding">
+        <div class="arrow">
+            <pre>
+                <div class="right">
+                    <button id="smallbtn" onclick="bannertext()"></button>
+                    <img src="images/book9.png" onclick="bannertext()">
+                    <img src="images/book7.png" onclick="bannertextmiddle()">
+                    <img src="images/book2.png" onclick="bannertext2()">
+                    <button id="smallbtn2"onclick="bannertext()"></button>
+                </div>
+            </pre>
+        </div>
+    </div>
+</div>
+<!-- Banner Content -->
+<div class="content2">
+    <div class="booktitle" id="titlebook">The Suitable Boy</div>
+    <p class="bookinfo" id="infobook">A Suitable Boy is a novel by Vikram Seth, published in 1993. With 1,349 pages,
+        the English–language book is one of the longest novels published in a single volume. A Suitable Boy is set
+        in a newly post-independence, post-partition India.</p>
+    <pre>                                                                                        <button class="bannerbtn"><a href="/404error.html">Read Book</a></button></pre>
+</div>
+<!-- Heading -->
+<div class="heading1" style="margin-top: 20%;">Features</div>
+    <div class="featurescontent">
+        <ion-icon name="library-outline"></ion-icon> <h2>Personalised Library</h2>
+        <ion-icon name="reader-outline"></ion-icon>  <h2>Read Online</h2>
+        <ion-icon name="timer-outline"></ion-icon>   <h2>Time Tracker</h2>
+    </div>
+
+<div class="heading1">Books</div>
+<div class="card">
+    <img src="images/book1.png">
+    <h2>The Horbit</h2>
+    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Ducimus odit enim magni ex, a placeat explicabo cumque impedit sapiente unde error debitis nobis nostrum, totam maxime iure! Incidunt esse, culpa quidem blanditiis, amet at nihil beatae assumenda voluptates praesentium cupiditate minima doloribus ipsum tempora laborum. Quibusdam ratione nesciunt est corporis.4
+        
+    </p>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</body>
+
+
+
+
+
+
+
+
+
+
+
+<script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+<script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+<script>
+    function bannertext() {
+        document.getElementById('titlebook').innerHTML = "The Invisible Man"
+        document.getElementById('infobook').innerHTML = "In this renowned novel by H.G. Wells. Eventually, the mysterious man, a scientist who has discovered the key to invisibility, clashes with the villagers and progressively becomes more unhinged and dangerous as he uses his powers for self-serving purposes."
+        document.getElementById('titlebook').style.color = "#ff3870";
+        document.getElementById('infobook').style.color = "#38e4ff";
+    }
+    function bannertext2() {
+        document.getElementById('titlebook').innerHTML = "HARRY POTTER"
+        document.getElementById('infobook').innerHTML = " Harry Potter and the Order of the Phoenix is a fantasy novel written by British author J. K. Rowling and the fifth novel in the Harry Potter series."
+    }
+    function bannertextmiddle() {
+        document.getElementById('titlebook').innerHTML = "The Suitable Boy"
+        document.getElementById('infobook').innerHTML = "A Suitable Boy is a novel by Vikram Seth, published in 1993. With 1,349 pages, the English–language book is one of the longest novels published in a single volume. A Suitable Boy is set in a newly post-independence, post-partition India."
+    }
+</script>
+ 
+</html>

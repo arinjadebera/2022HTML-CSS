@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Kamalisri Portfolio</title>
+    <script src="https://kit.fontawesome.com/a076d05399.js"></script>
+    <link rel="stylesheet" href="practice.css">
+    <link rel="shortcut icon" href="file:///home/kamalisri/Desktop/Programming/HTML/MY_Complete_Website/favicon.png" type="image/x-icon">
+        <div class="main_box">
+            <div class="sidebar_menu">
+                <div class="logo">
+                    <div id="mySidenav" class="sidenav"><br>
+                        <a href="javascript:void(0)" class="closebtn" onclick="closeNav()" style="font-size:30px;cursor:pointer;color: white;">&times;</a>
+                        <a href="index.html">Home</a> <br><br><br>
+                        <a href="About.html" target="_new">About</a><br><br><br>
+                        <a href="favicon.png">Docs</a><br><br><br>
+                        <a href="Codes.html">Codes</a><br><br><br>
+
+                    </div>
+                    <span style="font-size:30px;cursor:pointer;color: black;position: absolute;" onclick="openNav()">&#9776;</span>
+                    <a href="index.html">Kamalisri's Tutorials</a>
+                </div>
+            </div>
+        </div>
+</head><br>
+<body>
+    <div class="user">
+        <img src="avatar.png">
+        <h2>Kamalisri Bera</h2>
+        <h3>Student</h3>
+        <div class="menu-btn">
+            <div class="home"> home</div>
+        </div>
+        <div class="menu-btn">
+            <div class="about">about</div>
+        </div>
+        <div class="menu-btn">
+            <div class="services">services</div>
+        </div>
+        <div class="menu-btn">
+            <div class="contact">contact</div>
+        </div>
+    </div>
+</body>
+<script>
+        function openNav() {
+        document.getElementById("mySidenav").style.width = "250px";
+    }
+    
+    function closeNav() {
+        document.getElementById("mySidenav").style.width = "0";
+    }
+</script>
+</html>

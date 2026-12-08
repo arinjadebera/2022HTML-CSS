@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+  <div class="menu-bar">
+      <div id="mySidenav" class="sidenav">
+        <a href="javascript:void(0)" class="closebtn" onclick="closeNav()">&times;</a>
+        <a href="#">About</a>
+        <a href="#">Services</a>
+        <a href="#">Books</a>
+        <a href="#">Programs</a>
+        <a href="#">Source codes</a>
+      </div>
+      <span class="Heading" onclick="openNav()">&#9776; Kamalisri's Programming</span>
+    <ul>
+        <li class="active"><a href="#">Home</a></li>
+        <li><a href="#">About Me</a>
+            <div class="sub-menu-1">
+                <ul>
+                    <li><a href="#">Portfolio</a></li>
+                    <li><a href="#">Projects</a></li>
+                    <li><a href="#">My Team</a></li>
+                </ul>
+            </div>
+        </li>
+        <li><a href="#">Services</a></li>
+        <li><a href="#">Tutorials</a>
+            <div class="sub-menu-1">
+                <ul>
+                    <li><a href="#">Python</a></li>
+                    <li><a href="#">HTML</a></li>
+                    <li><a href="#">CSS</a></li>
+                    <li><a href="#">JavaScript</a></li>
+                </ul>
+            </div>
+        </li>  
+        <li><a href="#">Books</a></li>
+        <li><a href="#">Programs</a>
+            <div class="sub-menu-1">
+                <ul>
+                    <li><a href="#">Python</a></li>
+                    <li><a href="#">HTML</a></li>
+                    <li><a href="#">CSS</a></li>
+                    <li><a href="#">JavaScript</a></li>
+                </ul>
+            </div>
+        </li>
+        <li><a href="#">Codes</a>
+            <div class="sub-menu-1">
+                <ul>
+                    <li><a href="#">Python</a></li>
+                    <li><a href="#">HTML</a></li>
+                    <li><a href="#">CSS</a></li>
+                    <li><a href="#">JavaScript</a></li>
+                </ul>
+            </div>
+        </li>
+    </ul>
+  </div>
+  <link rel="stylesheet" href="glassbackground.css">
+  <div class="bubbles">
+    <span class="one"></span>
+    <span class="two"></span>
+    <span class="three"></span>
+    <span class="four"></span>
+    <span class="five"></span>
+    <span class="six"></span>
+    <span class="seven"></span>
+    </div>
+
+<script>
+function openNav() {
+  document.getElementById("mySidenav").style.width = "250px";
+}
+
+function closeNav() {
+  document.getElementById("mySidenav").style.width = "0";
+}
+</script>
+   
+</body>
+</html> 

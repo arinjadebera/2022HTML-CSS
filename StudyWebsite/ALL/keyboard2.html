@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="keyboard.css">
+    <link rel="shortcut icon" href="Image/favicon.png" type="image/x-icon">
+    <title>Keyboard -Kool Tutorials</title>
+</head>
+<body>
+
+<div class="maindiv">
+    <input id="keepnum" disabled><br><br><br><br>
+    <div>
+        <span><i><sub>`</sub> <sup>~</sup></i></span>
+        <span onclick="print('1')" ><i>1</i></span>
+        <span onclick="print('2')" ><i>2</i></span>
+        <span onclick="print('3')" ><i>3</i></span>
+        <span onclick="print('4')" ><i>4</i></span>
+        <span onclick="print('5')" ><i>5</i></span>
+        <span onclick="print('6')" ><i>6</i></span>
+        <span onclick="print('7')" ><i>7</i></span>
+        <span onclick="print('8')" ><i>8</i></span>
+        <span onclick="print('9')" ><i>9</i></span>
+        <span onclick="print('0')" ><i>0</i></span>
+        <span onclick="print('-')" ><i>-</i></span>
+        <span  ><i><sub onclick="print('+')">+</sub> <sub onclick="print('=')">=</sub></i></span>
+        <span><i>spaceBack</i></span><br>
+        <span class="Tab" ><i>Tab</i></span>
+        <span onclick="print('q')"><i>Q</i></span>
+        <span onclick="print('w')"><i>w</i></span>
+        <span onclick="print('e')"><i>e</i></span>
+        <span onclick="print('r')"><i>r</i></span>
+        <span onclick="print('t')"><i>t</i></span>
+        <span onclick="print('y')"><i>y</i></span>
+        <span onclick="print('u')"><i>u</i></span>
+        <span onclick="print('i')"><i>i</i></span>
+        <span onclick="print('o')"><i>o</i></span>
+        <span onclick="print('p')"><i>p</i></span>
+        <span ><i><sub onclick="print('[')">[</sub><sup onclick="print('{')">{</sup></i></span>
+        <span ><i><sub onclick="print(']')">]</sub><sup onclick="print('}')">}</sup></i></span>
+        <span ><i> <sub onclick="print('|')"></sub><sub onclick="print('/')">\</sub></i></span><br>
+        <span onclick=""><i>Caps Lock</i></span>
+        <span onclick="print('a')"><i>a</i></span>
+        <span onclick="print('s')"><i>s</i></span>
+        <span onclick="print('d')"><i>d</i></span>
+        <span onclick="print('f')"><i>f</i></span>
+        <span onclick="print('g')"><i>g</i></span>
+        <span onclick="print('h')"><i>h</i></span>
+        <span onclick="print('j')"><i>j</i></span>
+        <span onclick="print('k')"><i>k</i></span>
+        <span onclick="print('l')"><i>l</i></span>
+        <span ><i><sub onclick="print(':')">:</sub><sub onclick="print(';')">;</sub></i></span>
+        <span><i>" '</i></span>
+        <span><i>Enter</i></span><br>
+        <span><i>Shift</i></span>
+        <span onclick="print('z')"><i>z</i></span>
+        <span onclick="print('x')"><i>x</i></span>
+        <span onclick="print('c')"><i>c</i></span>
+        <span onclick="print('v')"><i>v</i></span>
+        <span onclick="print('b')"><i>b</i></span>
+        <span onclick="print('n')"><i>n</i></span>
+        <span onclick="print('m')"><i>m</i></span>
+        <span onclick="print(',')"><i>,</i></span>
+        <span onclick="print('.')"><i>.</i></span>
+        <span><i>? /</i></span>
+        <span><i>Shift</i></span><br>
+        <span><i>Ctrl</i></span>
+        <span style="color: white;"><i class="fa fa-windows"></i></span>
+        <span><i>Alt</i></span>
+        <span><i></i></span>
+        <span><i>Alt</i></span>
+        <span><i></i></span>
+        <span><i>Ctrl</i></span><br>
+    </div>
+</div>
+<script>
+    function print(value){
+        document.getElementById("keepnum").value+=value
+    }
+    function clear(){
+        document.getElementById("keepnum").innerText=""
+    }
+</script>
+</body>
+</html>

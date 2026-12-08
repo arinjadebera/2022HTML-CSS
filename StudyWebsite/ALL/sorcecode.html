@@ -1,0 +1,246 @@
+<html>
+    <head>
+      <link rel= "stylesheet" href="Menu.css">
+      <div class="main_box">
+          <div class="sidebar_menu">
+              <div class="logo">
+                  <div id="mySidenav" class="sidenav"><br>
+                      <a href="javascript:void(0)" class="closebtn" onclick="closeNav()" style="font-size:30px;cursor:pointer;color: white;">&times;</a>
+                      <a href="#">Home</a> <br><br><br>
+                      <a href="#">About</a><br><br><br>
+                      <a href="#">Docs</a><br><br><br>
+                      <a href="#">Tutorials</a><br><br><br>
+                      <a href="Codes.html">Codes</a><br><br><br>
+                  </div>
+                  <span style="font-size:30px;cursor:pointer;color: black;position: absolute;" onclick="openNav()">&#9776;</span>
+                  <a href="index.html">Learn by Easy Tutorials</a>
+              </div>
+          </div>
+      </div>
+    </head>
+    <body>
+      <img src="Calender.png" >
+      
+        <div class="tab">
+            <button class="tablinks" onclick="openCode(event, 'HTML')" id="defaultOpen">HTML</button>
+            <button class="tablinks" onclick="openCode(event, 'CSS')">CSS</button>
+            <button class="tablinks" onclick="openCode(event, 'JS')">JavaScript</button>
+            <button class="tablinks" onclick="openCode(event, 'Result')">Result</button>
+
+          </div>
+          <div id="HTML" class="tabcontent">
+            <h3>HTML</h3>
+            <pre> 
+              
+            </pre>
+          </div>
+          <div id="CSS" class="tabcontent">
+            <h3>CSS</h3>
+            <pre>
+@import url('https://fonts.googleapis.com/css?family=Poppins:200,300,400,500,600,700,800,900&display=swap');
+*
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+section
+{
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    overflow: hidden;
+}
+section::before
+{
+    content: '';
+    position: absolute;
+    width: 400px;
+    height: 400px;
+    background: linear-gradient(#ffc107, #e91e63);
+    border-radius: 50%;
+    transform: translate(-250px,-120px);
+}
+section::after
+{
+    content: '';
+    position: absolute;
+    width: 350px;
+    height: 350px;
+    background: linear-gradient(#2106f3, #31ff38);
+    border-radius: 50%;
+    transform: translate(250px,150px);
+}
+.box
+{
+    position: relative;
+    z-index: 1000;
+}
+.container
+{
+    position: relative;
+    width: 400px;
+    min-height: 400px;
+    background: rgba(255, 255, 255, 0.1);
+    box-shadow: 0 25px 45px rgba(0, 0, 0, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    border-right: 1px solid rgba(255, 255, 255, 0.2);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(25px);
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#dycalendar
+{
+    width: 100%;
+    padding: 20px;
+}
+#dycalendar table
+{
+    width: 100%;
+    margin-top: 40px;
+    border-spacing: 5px;
+}
+#dycalendar table tr:nth-child(1) td
+{
+    background: #fff;
+    color: #111;
+    border-radius: 4px;
+    font-weight: 600;
+}
+#dycalendar table td
+{
+    color: #fff;
+    padding: 10px;
+    cursor: pointer;
+    border-radius: 4px;
+}
+#dycalendar table td:hover
+{
+    background: #fff;
+    color: #111 !important;
+}
+.dycalendar-month-container .dycalendar-today-date, .dycalendar-month-container .dycalendar-target-date
+{
+    background: #fff;
+    color: #111 !important;
+}
+.dycalendar-month-container .dycalendar-header .dycalendar-prev-next-btn.prev-btn
+{
+    background: #fff;
+    color: #111 ;
+    width: 44px;
+    height: 38px;
+    left: 4px;
+    border-radius: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 24px;
+}
+.dycalendar-month-container .dycalendar-header .dycalendar-prev-next-btn.next-btn
+{
+    background: #fff;
+    color: #111 ;
+    width: 44px;
+    height: 38px;
+    right: 4px;
+    border-radius: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 24px;
+}
+.dycalendar-month-container .dycalendar-span-month-year
+{
+    color: #fff;
+    font-size: 1.5em;
+    font-weight: 600;
+}
+            </pre>
+          </div>
+          <div id="JS" class="tabcontent">
+            <h3>JavaScript</h3>
+            <pre>
+              /*!
+ * dyCalendar is a JavaScript library for creating Calendar.
+ *
+ * Author: Yusuf Shakeel
+ * https://github.com/yusufshakeel
+ *
+ * GitHub Link: https://github.com/yusufshakeel/dyCalendarJS
+ *
+ * MIT license
+ * Copyright (c) 2016 Yusuf Shakeel
+ *
+ * Date: 2014-08-17 sunday
+ */
+/*! dyCalendarJS | (c) 2016 Yusuf Shakeel | https://github.com/yusufshakeel/dyCalendarJS */
+            </pre>
+          </div>
+          <div id="Result" class="tabcontent">
+            <h3>Result</h3>
+            <pre><!DOCTYPE html>
+              <html lang="en">
+              <head>
+                  <meta charset="UTF-8">
+                  <title>Calendar</title>
+                  <link rel="stylesheet" href="dycalendar.css">
+                  <link rel="stylesheet" href="calender.css">
+              </head>
+              <body>
+                  <section>
+                      <div class="box">
+                          <div class="container">
+                              <div id="dycalendar"></div>
+                          </div>
+                      </div>
+                  </section>
+                  <script src="dycalendar.js"></script>
+                  <script>
+                      dycalendar.draw({
+                          target:'#dycalendar',
+                          type: 'month',
+                          dayformat: 'full',
+                          monthyformat: 'full',
+                          highlighttargetdate: true,
+                          prevnextbutton:'show'
+              
+                      })
+                  </script>
+              </body>
+              </html></pre>
+          </div>
+<script>
+function openNav() {
+  document.getElementById("mySidenav").style.width = "250px";
+}
+
+function closeNav() {
+  document.getElementById("mySidenav").style.width = "0";
+}
+
+// Get the element with id="defaultOpen" and click on it
+document.getElementById("defaultOpen").click();
+function openCode(evt, code) {
+  var i, tabcontent, tablinks;
+  tabcontent = document.getElementsByClassName("tabcontent");
+  for (i = 0; i < tabcontent.length; i++) {
+    tabcontent[i].style.display = "none";
+  }
+  tablinks = document.getElementsByClassName("tablinks");
+  for (i = 0; i < tablinks.length; i++) {
+    tablinks[i].className = tablinks[i].className.replace(" active", "");
+  }
+  document.getElementById(code).style.display = "block";
+  evt.currentTarget.className += " active";
+}
+</script>
+
+    </body>
+</html>

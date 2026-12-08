@@ -1,0 +1,144 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+body{
+    overflow: hidden;
+    min-height: 100vh;
+    background:linear-gradient(red, blue);
+}
+p{
+    font-size: 20px;
+}
+.main_box{
+    position: relative;
+    height: 60px;
+    width: 100%;
+}
+.main_box .sidebar_menu{
+    position: relative;
+    height: 100%;
+    width: 100%;
+    background: rgba(255, 255, 255, 0.1);
+    box-shadow: 0 0 6px rgba(61, 36, 36, 0.5);
+}
+.sidebar_menu .logo{
+    position: relative;
+    width: 100%;
+    height: 60px;
+    box-shadow:0 0 6px rgba(61, 36, 36, 0.5); 
+    background: white;
+}
+.sidebar_menu .logo a{
+    color: black;
+    font-size: 30px;
+    font-weight: 500;
+    position: absolute;
+    left: 50px;
+    line-height: 60px;
+    text-decoration: none;
+    overflow: hidden;
+}
+.sidebar_menu .menu{
+    position: absolute;
+    top: 50%;
+    width: 60px;
+    box-shadow:0 0 6px rgba(61, 36, 36, 0.5); 
+}
+.sidebar_menu .menu li{
+    margin-top: 6px;
+    padding: 14px 20px;
+}
+.sidebar_menu .menu i{
+    color: #fff;
+}
+.sidenav {
+    height: 100%;
+    width: 0;
+    text-align: center;
+    position: fixed;
+    z-index: 1;
+    top: 0;
+    left: 0;
+    background:  linear-gradient(red,blue);
+    overflow-x: hidden;
+    transition: 0.5s;
+    padding-top: 60px;
+}
+.sidenav a {
+    margin-left: 6px;
+    margin-right: 6px;
+    padding: 8px 8px 8px 32px;
+    text-decoration: none;
+    font-size: 25px;
+    color: #818181;
+    display: block;
+    transition: 0.3s;
+    overflow: hidden;
+}
+.sidenav a:hover {
+    color: white;
+}
+.sidenav .closebtn {
+    top: 0;
+    right: 25px;
+    font-size: 36px;
+    margin-left: 50px;  
+}
+
+@media screen and (max-height: 450px) {
+    .sidenav {padding-top: 15px;}
+    .sidenav a {font-size: 18px;}
+}
+.user{
+    color: white;
+    margin-top: 5vh;
+    margin-left: 8.5vh;
+    align-content: center;
+    height: 80vh;
+    width: 250px;
+    background: rgba(255, 255, 255, 0.1);
+    box-shadow: 0 25px 45px rgba(0, 0, 0, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    border-right: 1px solid rgba(255, 255, 255, 0.2);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(25px);
+    border-radius: 10px;
+    justify-content: center;
+    align-items: center;
+}
+.user img{
+    align-items: center;
+    justify-items: center;
+    margin-top: 25px;
+    margin-left: 60px;
+    height:25%;
+    width: 50%;
+    border-radius: 50%;
+    object-fit: cover;
+    box-shadow: 0 0 0 1rem rgba(255,255,255,.2);
+    border-radius: 50%;
+}
+.user h2{
+    text-align: center;
+    margin-top: 15px;
+}
+.user h3{
+    text-align: center;
+}
+.menu-btn{
+    text-decoration: none;
+    margin-top: 20px;
+    margin-left: 25px;
+    display: block;
+    font-size: 25px;
+    height: 40px;
+    width: 200px;
+    background:rgba(255,255,255,.2);
+    box-shadow: 0 1rem 2rem rgba(0,0,0,.2);
+    border-radius: 1rem;
+    transition: all .2s linear;
+    text-align: center;
+}

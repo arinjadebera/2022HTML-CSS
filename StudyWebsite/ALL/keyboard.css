@@ -1,0 +1,69 @@
+@import url('https://fonts.googleapis.com/css2?family=Quicksand&display=swap');
+*{  
+margin: 0;   
+padding: 0;
+box-sizing: border-box;
+font-family: 'Quicksand', sans-serif;
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: #232323;
+}
+span{
+    position: relative;
+    display: inline-block;
+    width: 80px;
+    height: 80px;
+    padding: 8px 15px;
+    border-radius: 10px;
+    background: linear-gradient(180def, #282828, #202020);
+    box-shadow: inset -8px 0 8px rgba(0, 0, 0, 0.15),
+    inset 0 -8px 8px rgba(0, 0, 0, 0.25),
+    0 0 0 2px rgba(0, 0, 0, 0.75),
+    10px 20px 25px rgba(0, 0, 0, 0.4);
+    overflow: hidden;
+}
+span:nth-child(14){width: 150px;}/*SpaceBack*/
+span:nth-child(16){width: 120px;}/*Tab*/
+span:nth-child(31){width: 160px;text-transform: uppercase;}/*Caps Lock*/
+span:nth-child(43){width: 155px;}/*Enter*/
+span:nth-child(45){width: 190px;}/*Shift*/
+span:nth-child(56){width: 210px;}/*Shift*/
+span:nth-child(58){width: 100px;}/*Ctrl*/
+span:nth-child(61){width: 700px;}/*space*/
+span:nth-child(64){width: 100px;}/*ctrl*/
+span:nth-child(73){position: fixed;}/*+*/
+
+
+span::before{
+    content: '';
+    position: absolute;
+    top: 3px;
+    left: 4px;
+    bottom: 14px;
+    right: 12px;
+    background: linear-gradient(90deg,#232323,#4a4a4a);
+    border-radius: 10px;
+    box-shadow: -10px -10px 10px rgba(255, 255, 255, 0.25), 10px 5px 10px rgba(0, 0, 0, 0.15);
+    border-left: 1px solid #0004;
+    border-bottom: 1px solid #0004;
+    border-top: 1px solid #0009;
+}
+span i{
+    position: relative;
+    color: white;
+    font-style: normal;
+    text-transform: uppercase;
+    font-size: 1.5em
+}
+span i .fa-windows{
+    color: white;
+}
+input{
+    height: 155px;
+    width: 100%;
+    font-size: 30pt;
+}

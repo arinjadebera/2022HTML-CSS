@@ -1,0 +1,26 @@
+body{
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+    background-image: linear-gradient(to bottom left,#0099cc,#33ccff,#cc33ff,#ff3399,#ff6666);
+    background-size: 350%;
+    animation: bganimation 15s infinite;
+}
+.text{
+    color: wheat;
+    text-align: center;
+    text-transform: uppercase;
+    margin: 359px 0;
+    font-size: 22px;
+}
+@keyframes bganimation{
+    0%{
+        background-position: 0% 50%;
+    }
+    50%{
+        background-position: 100% 50%;
+    }
+    100%{
+        background-position: 0% 50%;
+    }
+}

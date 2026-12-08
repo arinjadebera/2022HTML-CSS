@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Study City</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="favicon.png" type="image/x-icon">
+
+</head>
+
+
+<body>
+    <div class="mainmenu">
+
+        
+        <video autoplay loop muted plays-inline class="backvideo">
+            <source src="booksturning.mp4" type="video/mp4">
+        </video>
+
+        <nav>
+            <img src="favicon.png" class="logo">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="Syllabus.html">Syllabus</a></li>
+                <li><a href="learning.html">Learn</a></li>
+                <li><a href="prices.html">Prices</a></li>
+                <li style="margin-right: 30px;"><a href="login.html">Login</a></li>
+            </ul>
+            <img src="ALL/Image/sun.png" id="icon">
+        </nav>
+        <div class="content">
+            <h1>Study Any Concept</h1>
+            <a href="learning.html">Let's start learning</a>
+        </div>
+    </div>
+<!--
+    HOME  - <ion-icon name="home-outline"></ion-icon>
+    BOOKS - <ion-icon name="library-outline"></ion-icon>
+    LEARN - <ion-icon name="extension-puzzle-outline"></ion-icon>
+    LOGIN - <ion-icon name="person-outline"></ion-icon>
+    PRICE - <ion-icon name="pricetag-outline"></ion-icon>
+    GAME  - <ion-icon name="game-controller-outline"></ion-icon>
+    SHARE - <ion-icon name="arrow-redo-outline"></ion-icon>
+    DIMON - <ion-icon name="diamond-outline"></ion-icon>
+    SCHOL - <ion-icon name="school-outline"></ion-icon>
+-->
+
+    <div class="heading"><h1>Why Us?</h1></div>
+    <div class="container2">
+        <div class="box2">
+            <div class="videobx">
+                <video src="Children.mp4" muted autoplay loop></video>
+            </div>
+            <div class="contentbx">
+                <div class="content2">
+                    <h2>Video Caption One</h2>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dicta, illo fugit aut aperiam accusamus similique omnis nulla harum nisi id praesentium non, aliquam libero a dolorem impedit voluptates quae voluptate.</p>
+                </div>
+            </div>
+        </div>
+        <div class="box2">
+            <div class="videobx">
+                <video src="graduationcomplete.mp4" muted autoplay loop></video>
+
+            </div>
+            <div class="contentbx">
+                <div class="content2">
+                    <h2>Video Caption Two</h2>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dicta, illo fugit aut aperiam accusamus similique omnis nulla harum nisi id praesentium non, aliquam libero a dolorem impedit voluptates quae voluptate.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <br>
+
+
+    <div class="ParallaxVideo">
+        <video autoplay muted loop>
+        <source src="disscusion.mp4" type="video/mp4">
+        </video>
+        <div class="colorfultext"><h1>THANKS FOR VISITING</h1></div>
+    </div>
+</body>
+<script type="text/javascript">
+    let video = document.querySelector('video');
+    window.addEventListener('scroll', function(){
+        let value = 1 + window.scrollY/-600;
+        video.style.opacity = value
+    })
+</script>
+<script>
+    var icon = document.getElementById("icon");
+
+    icon.onclick = function(){
+        document.body.classList.toggle("dark-theme");
+        if(document.body.classList.contains("dark-theme")){
+            icon.src = "ALL/Image/moon.png";
+        }else{
+            icon.src = "ALL/Image/sun.png";
+        }
+
+    }
+</script>
+</html>
+
+    <!--<section>
+        <video src="booksturning.mp4"  autoplay="" muted="" loop=""></video>
+    </section>
+    <section>
+        <div class="content">
+            <h2>Fade out on scroll</h2>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolore molestias, nemo amet quos qui mollitia voluptatum? Exercitationem, labore error, laborum officia alias non quis minima quod mollitia, praesentium beatae voluptates adipisci vero provident consectetur distinctio cumque quaerat eligendi numquam eius! Quia recusandae aliquid ipsam autem esse, ut quibusdam vero at odit numquam magnam? Aperiam dolorem vitae veritatis beatae exercitationem quod nihil quae doloremque minus voluptas distinctio quo ea alias, neque voluptate officiis fuga delectus. Incidunt voluptatum et aut alias atque voluptas nostrum qui, ea distinctio est vitae aliquid dicta vel, animi ut sequi ipsam. Rem animi facilis nam eum eveniet nostrum ullam molestiae similique. Nam omnis fugit ea veritatis error totam tempore voluptatem incidunt, quos perspiciatis sequi numquam pariatur ut praesentium adipisci quae distinctio officia rerum blanditiis obcaecati architecto qui eius explicabo facere. Delectus molestias aut eum consequatur amet quis dicta veritatis iste exercitationem nulla dolorum qui omnis pariatur ex beatae, in ut. Magnam totam natus similique alias a consequuntur quod temporibus excepturi voluptas, nemo voluptates ab neque, repellat eligendi autem, nisi quis corporis exercitationem ullam odio esse? Ducimus vero voluptas soluta, incidunt assumenda natus cum ab veritatis iusto culpa asperiores ipsum ad delectus illo ipsa sequi! Voluptatibus doloribus dolorum culpa quibusdam aliquam! Soluta, excepturi exercitationem tempore quis inventore itaque ullam beatae! Placeat cupiditate aperiam temporibus voluptatibus eos mollitia enim perferendis excepturi vitae adipisci, quasi quaerat quam deserunt. In voluptatem qui at laboriosam placeat quibusdam illo distinctio a ut facilis quas fugiat eum alias ex, consectetur adipisci veritatis dolores molestiae omnis necessitatibus aperiam accusamus! Ad ex ducimus delectus soluta? Cum a ipsum accusamus. Doloribus consequatur, corrupti obcaecati, excepturi nisi facere quas placeat magnam optio, odio illo nulla eaque! Excepturi eum quae necessitatibus deleniti adipisci architecto ut eos, ipsam numquam in vel impedit dolores sint harum sequi nulla, cumque facere, illo expedita non culpa! Dignissimos iusto enim consequuntur ea! Praesentium provident numquam iusto pariatur voluptatem fuga quidem eaque amet expedita quaerat omnis facilis at tenetur, inventore labore sequi necessitatibus distinctio cumque ab asperiores officiis unde quis. Adipisci rerum nobis recusandae numquam magni veritatis fugit id quis laudantium qui dicta, a, itaque, cumque doloribus! Ratione accusamus et quibusdam debitis. Tempore, quos? Laudantium veniam perferendis repellendus fugiat voluptatem aspernatur et autem eligendi cumque, iure perspiciatis, fugit rem sapiente nostrum cum maiores impedit saepe deleniti nisi iste repellat hic, esse dignissimos modi. Voluptatem delectus soluta magni sunt molestiae accusamus aut tempore voluptates, possimus provident vitae quidem illum explicabo ab repellendus necessitatibus sint! Vitae excepturi consectetur nobis tempore, eius culpa minus delectus odio fuga praesentium dignissimos corrupti sint atque inventore id libero in iusto dolores numquam unde similique obcaecati non deserunt! Dolor qui aspernatur ipsam sapiente, eius, molestiae tempore deserunt, sint ex quo nemo culpa. Nihil saepe, quisquam eum at a dicta. Aliquam doloremque reiciendis enim, distinctio delectus perspiciatis quo quod dolor placeat, quaerat saepe magni officia quasi nulla laudantium consequatur repellendus amet deserunt tempora! Consectetur, atque illo accusantium odio facilis, cupiditate adipisci quo ea repellat, blanditiis eveniet? Dolor ratione magnam vel sequi maxime explicabo.</p>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolore molestias, nemo amet quos qui mollitia voluptatum? Exercitationem, labore error, laborum officia alias non quis minima quod mollitia, praesentium beatae voluptates adipisci vero provident consectetur distinctio cumque quaerat eligendi numquam eius! Quia recusandae aliquid ipsam autem esse, ut quibusdam vero at odit numquam magnam? Aperiam dolorem vitae veritatis beatae exercitationem quod nihil quae doloremque minus voluptas distinctio quo ea alias, neque voluptate officiis fuga delectus. Incidunt voluptatum et aut alias atque voluptas nostrum qui, ea distinctio est vitae aliquid dicta vel, animi ut sequi ipsam. Rem animi facilis nam eum eveniet nostrum ullam molestiae similique. Nam omnis fugit ea veritatis error totam tempore voluptatem incidunt, quos perspiciatis sequi numquam pariatur ut praesentium adipisci quae distinctio officia rerum blanditiis obcaecati architecto qui eius explicabo facere. Delectus molestias aut eum consequatur amet quis dicta veritatis iste exercitationem nulla dolorum qui omnis pariatur ex beatae, in ut. Magnam totam natus similique alias a consequuntur quod temporibus excepturi voluptas, nemo voluptates ab neque, repellat eligendi autem, nisi quis corporis exercitationem ullam odio esse? Ducimus vero voluptas soluta, incidunt assumenda natus cum ab veritatis iusto culpa asperiores ipsum ad delectus illo ipsa sequi! Voluptatibus doloribus dolorum culpa quibusdam aliquam! Soluta, excepturi exercitationem tempore quis inventore itaque ullam beatae! Placeat cupiditate aperiam temporibus voluptatibus eos mollitia enim perferendis excepturi vitae adipisci, quasi quaerat quam deserunt. In voluptatem qui at laboriosam placeat quibusdam illo distinctio a ut facilis quas fugiat eum alias ex, consectetur adipisci veritatis dolores molestiae omnis necessitatibus aperiam accusamus! Ad ex ducimus delectus soluta? Cum a ipsum accusamus. Doloribus consequatur, corrupti obcaecati, excepturi nisi facere quas placeat magnam optio, odio illo nulla eaque! Excepturi eum quae necessitatibus deleniti adipisci architecto ut eos, ipsam numquam in vel impedit dolores sint harum sequi nulla, cumque facere, illo expedita non culpa! Dignissimos iusto enim consequuntur ea! Praesentium provident numquam iusto pariatur voluptatem fuga quidem eaque amet expedita quaerat omnis facilis at tenetur, inventore labore sequi necessitatibus distinctio cumque ab asperiores officiis unde quis. Adipisci rerum nobis recusandae numquam magni veritatis fugit id quis laudantium qui dicta, a, itaque, cumque doloribus! Ratione accusamus et quibusdam debitis. Tempore, quos? Laudantium veniam perferendis repellendus fugiat voluptatem aspernatur et autem eligendi cumque, iure perspiciatis, fugit rem sapiente nostrum cum maiores impedit saepe deleniti nisi iste repellat hic, esse dignissimos modi. Voluptatem delectus soluta magni sunt molestiae accusamus aut tempore voluptates, possimus provident vitae quidem illum explicabo ab repellendus necessitatibus sint! Vitae excepturi consectetur nobis tempore, eius culpa minus delectus odio fuga praesentium dignissimos corrupti sint atque inventore id libero in iusto dolores numquam unde similique obcaecati non deserunt! Dolor qui aspernatur ipsam sapiente, eius, molestiae tempore deserunt, sint ex quo nemo culpa. Nihil saepe, quisquam eum at a dicta. Aliquam doloremque reiciendis enim, distinctio delectus perspiciatis quo quod dolor placeat, quaerat saepe magni officia quasi nulla laudantium consequatur repellendus amet deserunt tempora! Consectetur, atque illo accusantium odio facilis, cupiditate adipisci quo ea repellat, blanditiis eveniet? Dolor ratione magnam vel sequi maxime explicabo.</p>
+        </div>
+    </section>
+    <script type="text/javascript">
+        let video = document.querySelector('video');
+        window.addEventListener('scroll', function(){
+            let value = 1 + window.scrollY/-600;
+            video.style.opacity = value
+        })
+    </script>-->

@@ -1,0 +1,281 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+p{
+    font-size: 20px;
+}
+.main_box{
+    position: relative;
+    height: 60px;
+    width: 100%;
+}
+.main_box .sidebar_menu{
+    position: relative;
+    height: 100%;
+    width: 100%;
+    background: rgba(255, 255, 255, 0.1);
+    box-shadow: 0 0 6px rgba(61, 36, 36, 0.5);
+}
+.sidebar_menu .logo{
+    position: relative;
+    width: 100%;
+    height: 60px;
+    box-shadow:0 0 6px rgba(61, 36, 36, 0.5); 
+    background: white;
+}
+.sidebar_menu .logo a{
+    color: black;
+    font-size: 30px;
+    font-weight: 500;
+    position: absolute;
+    left: 50px;
+    line-height: 60px;
+    text-decoration: none;
+    overflow: hidden;
+}
+.sidebar_menu .menu{
+    position: absolute;
+    top: 50%;
+    width: 60px;
+    box-shadow:0 0 6px rgba(61, 36, 36, 0.5); 
+}
+.sidebar_menu .menu li{
+    margin-top: 6px;
+    padding: 14px 20px;
+}
+.sidebar_menu .menu i{
+    color: #fff;
+}
+.sidenav {
+    height: 100%;
+    width: 0;
+    text-align: center;
+    position: fixed;
+    z-index: 1;
+    top: 0;
+    left: 0;
+    
+    background:  linear-gradient(red,blue);
+    overflow-x: hidden;
+    transition: 0.5s;
+    padding-top: 60px;
+}
+.sidenav a {
+    margin-left: 6px;
+    margin-right: 6px;
+    padding: 8px 8px 8px 32px;
+    text-decoration: none;
+    font-size: 25px;
+    color: #818181;
+    display: block;
+    transition: 0.3s;
+    overflow: hidden;
+}
+.sidenav a:hover {
+    color: white;
+}
+.sidenav .closebtn {
+    top: 0;
+    right: 25px;
+    font-size: 36px;
+    margin-left: 50px;  
+}
+
+@media screen and (max-height: 450px) {
+    .sidenav {padding-top: 15px;}
+    .sidenav a {font-size: 18px;}
+}
+::-webkit-scrollbar{
+    width: 12px;
+    background: transparent;
+}
+::-webkit-scrollbar-thumb{
+    background: linear-gradient(transparent,blue);
+    border-radius: 50px;
+}
+::-webkit-scrollbar-thumb:hover{
+    background: linear-gradient(red,blue);
+    border-radius: 50px;
+}
+.typewriter {
+    color: black;
+    font-family: sans-serif;
+    overflow: hidden; 
+    white-space: nowrap; 
+    margin: 0 auto; 
+    animation: typing 3.5s;
+}
+@keyframes typing {
+    from { width: 0 }
+    to { width: 100% }
+}
+img{
+    height: 100vh;
+    width: 100%;
+}
+.parallax-img {
+    background-image: url("Screenshot\ from\ 2021-10-24\ 07-01-52.png");
+    min-width: 100vh; 
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;   
+}
+.heading{
+    background: linear-gradient(red,blue);
+    font-size: 30px;
+    color: white;
+    text-align: center;
+}
+.image-card a{
+    text-align: center;
+    text-decoration: none;
+    background: transparent;
+    font-size: 25px;
+    align-content: center;
+    color: black;
+    font-weight: bold;
+    position: absolute;
+    padding: 20px;
+}
+.card{
+    display: inline-block;
+    align-content: center;
+    margin-top: 10px;
+    margin-left: 10px;
+    height: 90vh;
+    width: 61vh;
+    border: 2px solid black;
+    border-radius: 50px;
+    background: rgba(255, 255, 255, 0.05);
+    z-index: 100;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(20px);
+    transition: all 0.5s;
+    background:white;
+}
+.card:hover{
+    box-shadow: 0 15px 50px rgba(0, 0, 0, 0.1), 0 15px 50px rgba(0, 0, 0, 0.1), 0 15px 50px rgba(0, 0, 0, 0.1),0 15px 50px rgba(0, 0, 0, 0.1);
+}
+.card img{
+    height: 50vh;
+    width: 60vh;
+    border: 2px soid red;
+    border-radius: 50px;
+    box-shadow: 0 25px 45px rgba(0, 0, 0, 0.1);
+}
+.card p{
+    text-align: center ;
+    font-size: 20px;
+}
+.card a{
+    margin-top: 6px;
+    margin-left: 100px;
+    font-size: 20px;
+    color: black;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+    transition: 0.5s;
+}
+.card a:hover{
+    align-content: center;
+    font-size: 25px;
+    color: red;
+    text-align: center;
+    text-decoration: none;
+    background: rgba(255, 255, 255, 0.05);
+    box-shadow: 0 15px 25px rgba(0, 0, 0, 0.3);
+    z-index: 100;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(20vh);
+    transition: 0.5s;
+}
+h1{
+    background:linear-gradient( red,blue);
+    width: 100%;
+    color: white;
+    text-align: center;
+    cursor: pointer;
+}
+.tab {
+    width: 1000px;
+    margin-left: 10vh;
+    overflow: hidden;
+    background-color: #000000;
+}
+.tab button {
+    color: white;
+    background-color: inherit;
+    float: left;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    padding: 14px 16px;
+    transition: 0.3s;
+}
+.tab button:hover {
+    background-color: rgb(48, 47, 47);
+}
+.tab button.active {
+    background-color: rgb(48, 47, 47);
+}
+.tabcontent {
+    margin-left: 10vh;
+    width: 1000px;
+    color: white;
+    display: none;
+    padding: 6px 12px;
+    border-top: none;
+    background: rgb(48, 47, 47);
+    font-size: 12.1px;
+}
+.tabcontent h3{
+    text-align: center;
+}
+footer{
+    position: relative;
+    bottom: 0;
+    width: 100%;
+    background: linear-gradient(red,blue);
+    color: black;
+    text-decoration: none;
+}
+.main-content{
+    display: flex;
+}
+.main-content .box{
+    flex-basis: 50%;
+    padding: 10px 20px;
+}
+.box h2{
+    font-size: 1.125rem;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+.box .content{
+    margin: 20px 0 0 0;
+}
+.left .content .social{
+    margin: 20px 0 0 0;
+}
+.left .content .social a{
+    padding: 0 2px;
+}
+.left .content .social a span{
+    height: 40px;
+    width: 40px;
+    background: linear-gradient(rgba(255, 0, 0, 0.801), rgba(0, 0, 255, 0.801));
+    line-height: 40px;
+    text-align: center;
+    font-size: 18px;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+.left .content .social a span:hover{
+    color: black;
+}
+

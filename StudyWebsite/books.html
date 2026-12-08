@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Study City</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="favicon.png" type="image/x-icon">
+</head>
+<body>
+    <div class="mainmenu">
+        <nav>
+            <img src="favicon.png" class="logo">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="Syllabus.html">Syllabus</a></li>
+                ="                <li><a href="learning.html">Learn</a></li>
+                <li><a href="prices.html">Prices</a></li>
+                <li style="margin-right: 30px;"><a href="login.html">Login</a></li>
+            </ul>
+            <img src="ALL/Image/sun.png" id="icon">
+        </nav>
+    </div>
+
+<script>
+    var icon = document.getElementById("icon");
+
+    icon.onclick = function(){
+        document.body.classList.toggle("dark-theme");
+        if(document.body.classList.contains("dark-theme")){
+            icon.src = "ALL/Image/moon.png";
+        }else{
+            icon.src = "ALL/Image/sun.png";
+        }
+
+    }
+</script>
+</body>
+</html>
